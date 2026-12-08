@@ -10,7 +10,8 @@ TrueTypeFontImporter:
   includeFontData: 1
   fontNames:
   - Hemi Head
-  fallbackFontReferences: []
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 483d01eba6b14f7da41dce6f2b7d447d, type: 3}
   customCharacters: 
   fontRenderingMode: 0
   ascentCalculationMode: 1

@@ -37,6 +37,11 @@ namespace Game.Race
 		[SerializeField]
 		private Text _bannerText;
 
+		private void Awake()
+		{
+			_bannerText.text = TSW.Loca.DirtyLoca.GetValueOrDefault("RaceStart", _bannerText.text);
+		}
+
 		public void TestCountDown()
 		{
 			StartCoroutine(CountDownRoutine(false));
@@ -85,7 +90,7 @@ namespace Game.Race
 			yield return new WaitForSeconds(_waitTime);
 			LightGo();
 			Audio.SoundFx.Instance.Play("CountdownLast3D", transform);
-			_bannerText.text = "GO!!";
+			_bannerText.text = TSW.Loca.DirtyLoca.GetTextValue("RaceGo");
 		}
 
 		private void LightAllColor(Material material)

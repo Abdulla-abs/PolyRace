@@ -22,10 +22,16 @@ namespace TSW.Loca
 		{
 			return _instance._GetValue(key);
 		}
+		public static string GetValueOrDefault(string key, string fallback)
+		{
+			string value;
+			return key != null && _instance._keyValueDict != null && _instance._keyValueDict.TryGetValue(key, out value) ? value : fallback;
+		}
 		public static void UseLanguage(string code)
 		{
 			_instance._UseLanguage(code);
 		}
+		public const string DefaultLanguageCode = "zh-CN";
 		public static string CurrentLanguageCode { get; private set; } = string.Empty;
 		public static string[] AvailableLanguageCode => _instance._AvailableLanguageCode;
 
@@ -58,7 +64,7 @@ namespace TSW.Loca
 					_resxByLangCode[tokens[0]] = tokens[1];
 				}
 			}
-			LoadLanguage("en");
+			_UseLanguage(DefaultLanguageCode);
 
 		}
 
@@ -84,18 +90,23 @@ namespace TSW.Loca
 
 		private void _UseLanguage(string code)
 		{
+			if (!LoadLanguage(code))
+			{
+				if (code == DefaultLanguageCode || !LoadLanguage(DefaultLanguageCode))
+					return;
+				code = DefaultLanguageCode;
+			}
 			CurrentLanguageCode = code;
-			LoadLanguage(code);
 			OnLanguageChanged?.Invoke();
 		}
 
-		private void LoadLanguage(string code)
+		private bool LoadLanguage(string code)
 		{
 			string resxFileName;
 			if (!_resxByLangCode.TryGetValue(code, out resxFileName))
 			{
 				Debug.LogError($"No language found for code {code}");
-				return;
+				return false;
 			}
 			try
 			{
@@ -104,9 +115,10 @@ namespace TSW.Loca
 			catch (System.Exception ex)
 			{
 				Debug.LogError($"Fail to load language {code} {ex.Message}");
-				return;
+				return false;
 			}
 			_keyValueDict = _reader.Data;
+			return true;
 		}
 	}
 

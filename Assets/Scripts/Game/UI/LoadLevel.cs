@@ -16,7 +16,8 @@ namespace Game.UI
 		private void Update()
 		{
 			_slider.value = _builder.Progress();
-			_createStep.text = _builder.ProgressStep();
+			string step = _builder.ProgressStep();
+			_createStep.text = TSW.Loca.DirtyLoca.GetValueOrDefault("Loading" + step, step);
 		}
 
 		public void SetBuilder(LevelBuilder builder)

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root><!-- 
     Microsoft ResX Schema 
     
@@ -847,4 +847,34 @@ Restante</value>
 		<value>Seu
 Posto</value>
 	</data>
+  <data name="RaceGo" xml:space="preserve"><value>GO!!</value></data>
+  <data name="Finish" xml:space="preserve"><value>FINISH</value></data>
+  <data name="Demo" xml:space="preserve"><value>Demo</value></data>
+  <data name="EnterSeed" xml:space="preserve"><value>Enter seed ...</value></data>
+  <data name="Units" xml:space="preserve"><value>Units</value></data>
+  <data name="CreditsDeveloper" xml:space="preserve"><value>A game by Vincent Themereau
+@vthemereau</value></data>
+  <data name="CreditsAudio" xml:space="preserve"><value>Music and Sound by Gabe Castro</value></data>
+  <data name="CreditsDesign" xml:space="preserve"><value>Hovercrafts Design by Buryat Sky</value></data>
+  <data name="LoadingLevel is static" xml:space="preserve"><value>Level is static</value></data>
+  <data name="LoadingLooking under the table" xml:space="preserve"><value>Looking under the table</value></data>
+  <data name="LoadingRaceTrackFinder" xml:space="preserve"><value>RaceTrackFinder</value></data>
+  <data name="LoadingChunkDataCreator" xml:space="preserve"><value>ChunkDataCreator</value></data>
+  <data name="LoadingChunkOverlappingSetter" xml:space="preserve"><value>ChunkOverlappingSetter</value></data>
+  <data name="LoadingChunkMeshCreator" xml:space="preserve"><value>ChunkMeshCreator</value></data>
+  <data name="LoadingChunkMeshModeler" xml:space="preserve"><value>ChunkMeshModeler</value></data>
+  <data name="LoadingChunkObjectCreator" xml:space="preserve"><value>ChunkObjectCreator</value></data>
+  <data name="LoadingCloudObjectCreator" xml:space="preserve"><value>CloudObjectCreator</value></data>
+  <data name="LoadingSceneryObjectCreator" xml:space="preserve"><value>SceneryObjectCreator</value></data>
+  <data name="LoadingMountainObjectCreator" xml:space="preserve"><value>MountainObjectCreator</value></data>
+  <data name="LoadingSideArrowObjectCreator" xml:space="preserve"><value>SideArrowObjectCreator</value></data>
+  <data name="LoadingRaceTrackObjectCreator" xml:space="preserve"><value>RaceTrackObjectCreator</value></data>
+  <data name="LoadingBonusSlotCreator" xml:space="preserve"><value>BonusSlotCreator</value></data>
+  <data name="LoadingCombiner" xml:space="preserve"><value>Combiner</value></data>
+  <data name="Hovercraft0" xml:space="preserve"><value>Titan</value></data>
+  <data name="Hovercraft3" xml:space="preserve"><value>Tracer</value></data>
+  <data name="Hovercraft2" xml:space="preserve"><value>TrackR</value></data>
+  <data name="Hovercraft1" xml:space="preserve"><value>T-Rex</value></data>
+  <data name="CreditsVersion" xml:space="preserve"><value>Version: 0.8.1</value></data>
+  <data name="RaceStart" xml:space="preserve"><value>START</value></data>
 </root>

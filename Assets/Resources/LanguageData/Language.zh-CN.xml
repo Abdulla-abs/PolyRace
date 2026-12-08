@@ -1,0 +1,880 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root><!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+	<data name="Quality0" xml:space="preserve">
+		<value>0 / 低</value>
+	</data>
+	<data name="Quality1" xml:space="preserve">
+		<value>1 / 中</value>
+	</data>
+	<data name="Quality2" xml:space="preserve">
+		<value>2 / 高</value>
+	</data>
+	<data name="ModeHelpROTD" xml:space="preserve">
+		<value>每天一条全球统一赛道。挑战其他玩家的幽灵赛车，冲击排行榜。</value>
+	</data>
+	<data name="About" xml:space="preserve">
+		<value>关于</value>
+	</data>
+	<data name="Acceleration" xml:space="preserve">
+		<value>加速度</value>
+	</data>
+	<data name="ControlActionColumn" xml:space="preserve">
+		<value>操作</value>
+	</data>
+	<data name="Add" xml:space="preserve">
+		<value>添加</value>
+	</data>
+	<data name="All" xml:space="preserve">
+		<value>全部</value>
+	</data>
+	<data name="Apply" xml:space="preserve">
+		<value>应用</value>
+	</data>
+	<data name="ApplyVideoSettings" xml:space="preserve">
+		<value>应用画面设置</value>
+	</data>
+	<data name="Arctic" xml:space="preserve">
+		<value>极地</value>
+	</data>
+	<data name="Audio" xml:space="preserve">
+		<value>音频</value>
+	</data>
+	<data name="AudioVideoLocalization" xml:space="preserve">
+		<value>音频
+画面
+语言</value>
+	</data>
+	<data name="Automatic" xml:space="preserve">
+		<value>自动</value>
+	</data>
+	<data name="MetricAvgSpeed" xml:space="preserve">
+		<value>平均速度</value>
+	</data>
+	<data name="Back" xml:space="preserve">
+		<value>返回</value>
+	</data>
+	<data name="AchChampion" xml:space="preserve">
+		<value>在每日竞速中进入前 10 名</value>
+	</data>
+	<data name="AchLegend" xml:space="preserve">
+		<value>在每日竞速中进入前 3 名</value>
+	</data>
+	<data name="ColorBlack" xml:space="preserve">
+		<value>黑色</value>
+	</data>
+	<data name="ControlBoost" xml:space="preserve">
+		<value>加速</value>
+	</data>
+	<data name="Brake" xml:space="preserve">
+		<value>刹车</value>
+	</data>
+	<data name="ControlBrake" xml:space="preserve">
+		<value>刹车</value>
+	</data>
+	<data name="ControlCameraType" xml:space="preserve">
+		<value>镜头类型</value>
+	</data>
+	<data name="ControlCameraView" xml:space="preserve">
+		<value>镜头视角</value>
+	</data>
+	<data name="Cancel" xml:space="preserve">
+		<value>取消</value>
+	</data>
+	<data name="Challenge" xml:space="preserve">
+		<value>挑战</value>
+	</data>
+	<data name="ChallengeButton" xml:space="preserve">
+		<value>挑战</value>
+	</data>
+	<data name="ModeHelpChallenge" xml:space="preserve">
+		<value>挑战由赛道和幽灵赛车组成。创建并分享你的挑战，或游玩其他玩家的挑战。</value>
+	</data>
+	<data name="ChallengeDescription" xml:space="preserve">
+		<value>挑战说明</value>
+	</data>
+	<data name="ChallengeFailed" xml:space="preserve">
+		<value>挑战失败</value>
+	</data>
+	<data name="ChallengeGoal" xml:space="preserve">
+		<value>挑战目标：</value>
+	</data>
+	<data name="ChallengeMode" xml:space="preserve">
+		<value>挑战模式</value>
+	</data>
+	<data name="ChallengeSucceed" xml:space="preserve">
+		<value>挑战成功</value>
+	</data>
+	<data name="ModeHelpTraining" xml:space="preserve">
+		<value>选择悬浮赛车，生成赛道，在计时赛、距离赛或探索模式中练习。</value>
+	</data>
+	<data name="Code" xml:space="preserve">
+		<value>代码：</value>
+	</data>
+	<data name="Confirm" xml:space="preserve">
+		<value>确认</value>
+	</data>
+	<data name="MetricEnergyConsumption" xml:space="preserve">
+		<value>能量消耗</value>
+	</data>
+	<data name="Continental" xml:space="preserve">
+		<value>大陆</value>
+	</data>
+	<data name="ControlControllerColumn" xml:space="preserve">
+		<value>手柄</value>
+	</data>
+	<data name="ControlSettings" xml:space="preserve">
+		<value>操作设置</value>
+	</data>
+	<data name="CreateChallengeButton" xml:space="preserve">
+		<value>创建</value>
+	</data>
+	<data name="AchHobbyist" xml:space="preserve">
+		<value>创建 1 次挑战</value>
+	</data>
+	<data name="AchArtist" xml:space="preserve">
+		<value>创建 10 次挑战</value>
+	</data>
+	<data name="AchBoss" xml:space="preserve">
+		<value>创建 100 次挑战</value>
+	</data>
+	<data name="AchIndustry" xml:space="preserve">
+		<value>创建 50 次挑战</value>
+	</data>
+	<data name="CreateChallengeTitle" xml:space="preserve">
+		<value>创建挑战</value>
+	</data>
+	<data name="Creator" xml:space="preserve">
+		<value>创建者：</value>
+	</data>
+	<data name="ColorCyan" xml:space="preserve">
+		<value>青色</value>
+	</data>
+	<data name="Desert" xml:space="preserve">
+		<value>沙漠</value>
+	</data>
+	<data name="Difficulty" xml:space="preserve">
+		<value>难度</value>
+	</data>
+	<data name="Distance" xml:space="preserve">
+		<value>距离赛</value>
+	</data>
+	<data name="MetricDistance" xml:space="preserve">
+		<value>行驶距离</value>
+	</data>
+	<data name="ControlDodge" xml:space="preserve">
+		<value>闪避</value>
+	</data>
+	<data name="Easy" xml:space="preserve">
+		<value>简单</value>
+	</data>
+	<data name="EndOfRace" xml:space="preserve">
+		<value>比赛结束</value>
+	</data>
+	<data name="Endless" xml:space="preserve">
+		<value>无尽模式</value>
+	</data>
+	<data name="LanguageName" xml:space="preserve">
+		<value>简体中文</value>
+	</data>
+	<data name="ChallengeCodeHelp" xml:space="preserve">
+		<value>输入挑战代码</value>
+	</data>
+	<data name="EnterChallengeShortCode" xml:space="preserve">
+		<value>在下方输入挑战短码</value>
+	</data>
+	<data name="LocalId" xml:space="preserve">
+		<value>zh-CN</value>
+	</data>
+	<data name="ExitLeaderboard" xml:space="preserve">
+		<value>退出排行榜</value>
+	</data>
+	<data name="ExitOptions" xml:space="preserve">
+		<value>退出设置</value>
+	</data>
+	<data name="ExitReplay" xml:space="preserve">
+		<value>退出回放</value>
+	</data>
+	<data name="Extreme" xml:space="preserve">
+		<value>极限</value>
+	</data>
+	<data name="ShareChallengeFailed" xml:space="preserve">
+		<value>分享挑战失败，请稍后重试。</value>
+	</data>
+	<data name="Filters" xml:space="preserve">
+		<value>筛选</value>
+	</data>
+	<data name="FindChallengeButton" xml:space="preserve">
+		<value>查找</value>
+	</data>
+	<data name="FindChallengeTitle" xml:space="preserve">
+		<value>查找挑战</value>
+	</data>
+	<data name="AchBullitt" xml:space="preserve">
+		<value>完成简单难度计时赛，全程无碰撞、不刹车且持续加速</value>
+	</data>
+	<data name="AchImpossible" xml:space="preserve">
+		<value>完成极限难度计时赛，全程无碰撞且不刹车</value>
+	</data>
+	<data name="AchFangio" xml:space="preserve">
+		<value>完成普通难度计时赛，全程无碰撞、不刹车且持续加速</value>
+	</data>
+	<data name="AchThankYou" xml:space="preserve">
+		<value>完成全部任务</value>
+	</data>
+	<data name="AchWhoAreYou" xml:space="preserve">
+		<value>完成困难难度计时赛，全程无碰撞且不刹车</value>
+	</data>
+	<data name="Fullscreen" xml:space="preserve">
+		<value>全屏</value>
+	</data>
+	<data name="Gain" xml:space="preserve">
+		<value>获得</value>
+	</data>
+	<data name="GamePaused" xml:space="preserve">
+		<value>游戏暂停</value>
+	</data>
+	<data name="Games" xml:space="preserve">
+		<value>场次</value>
+	</data>
+	<data name="GamesChallengeDescription" xml:space="preserve">
+		<value>场次：</value>
+	</data>
+	<data name="MissionUnlockCount" xml:space="preserve">
+		<value>再获得 {0} 颗星即可解锁下一关。</value>
+	</data>
+	<data name="AchLikeTheGame" xml:space="preserve">
+		<value>所有任务均获得 5 颗星</value>
+	</data>
+	<data name="RankGrandmaster" xml:space="preserve">
+		<value>宗师</value>
+	</data>
+	<data name="ColorGreen" xml:space="preserve">
+		<value>绿色</value>
+	</data>
+	<data name="ColorGrey" xml:space="preserve">
+		<value>灰色</value>
+	</data>
+	<data name="Hard" xml:space="preserve">
+		<value>困难</value>
+	</data>
+	<data name="Hello" xml:space="preserve">
+		<value>你好，{0}：</value>
+	</data>
+	<data name="MetricHitNumber" xml:space="preserve">
+		<value>碰撞次数</value>
+	</data>
+	<data name="Hovercraft" xml:space="preserve">
+		<value>悬浮赛车</value>
+	</data>
+	<data name="HovercraftSelection" xml:space="preserve">
+		<value>选择赛车</value>
+	</data>
+	<data name="KeepVideoSettings" xml:space="preserve">
+		<value>保留画面设置？</value>
+	</data>
+	<data name="ControlKeyboardColumn" xml:space="preserve">
+		<value>键盘</value>
+	</data>
+	<data name="LanguageLabel" xml:space="preserve">
+		<value>语言</value>
+	</data>
+	<data name="Leaderboard" xml:space="preserve">
+		<value>排行榜</value>
+	</data>
+	<data name="RankAdept" xml:space="preserve">
+		<value>学徒</value>
+	</data>
+	<data name="Level" xml:space="preserve">
+		<value>赛道</value>
+	</data>
+	<data name="LevelSelection" xml:space="preserve">
+		<value>选择赛道</value>
+	</data>
+	<data name="RestoreDefaultsButtonLabel" xml:space="preserve">
+		<value>恢复默认</value>
+	</data>
+	<data name="Localization" xml:space="preserve">
+		<value>语言</value>
+	</data>
+	<data name="NotificationLowTimer" xml:space="preserve">
+		<value>时间即将耗尽</value>
+	</data>
+	<data name="MainMenu" xml:space="preserve">
+		<value>主菜单</value>
+	</data>
+	<data name="RankMaster" xml:space="preserve">
+		<value>大师</value>
+	</data>
+	<data name="MasterVolume" xml:space="preserve">
+		<value>主音量</value>
+	</data>
+	<data name="MetricMaxSpeed" xml:space="preserve">
+		<value>最高速度</value>
+	</data>
+	<data name="MissionButton" xml:space="preserve">
+		<value>任务</value>
+	</data>
+	<data name="MissionGoal" xml:space="preserve">
+		<value>任务目标：</value>
+	</data>
+	<data name="ModeHelpMission" xml:space="preserve">
+		<value>任务由开发者录制的幽灵赛车和对应赛道组成。</value>
+	</data>
+	<data name="Mode" xml:space="preserve">
+		<value>模式</value>
+	</data>
+	<data name="MissionTitle" xml:space="preserve">
+		<value>任务模式</value>
+	</data>
+	<data name="MusicVolume" xml:space="preserve">
+		<value>音乐音量</value>
+	</data>
+	<data name="PlayerName" xml:space="preserve">
+		<value>名称</value>
+	</data>
+	<data name="New" xml:space="preserve">
+		<value>新</value>
+	</data>
+	<data name="NewGame" xml:space="preserve">
+		<value>新游戏</value>
+	</data>
+	<data name="NewRecord" xml:space="preserve">
+		<value>新纪录</value>
+	</data>
+	<data name="ControlNextCameraType" xml:space="preserve">
+		<value>下一镜头类型</value>
+	</data>
+	<data name="ControlNextCameraView" xml:space="preserve">
+		<value>下一镜头视角</value>
+	</data>
+	<data name="ROTDNextSession" xml:space="preserve">
+		<value>下一场
+比赛</value>
+	</data>
+	<data name="No" xml:space="preserve">
+		<value>否</value>
+	</data>
+	<data name="ChallengeNoFound" xml:space="preserve">
+		<value>未找到挑战。</value>
+	</data>
+	<data name="None" xml:space="preserve">
+		<value>无</value>
+	</data>
+	<data name="Normal" xml:space="preserve">
+		<value>普通</value>
+	</data>
+	<data name="RankNovice" xml:space="preserve">
+		<value>新手</value>
+	</data>
+	<data name="ChallengeHelpPopup3" xml:space="preserve">
+		<value>只会分享你的最佳成绩。</value>
+	</data>
+	<data name="Options" xml:space="preserve">
+		<value>设置</value>
+	</data>
+	<data name="ColorOrange" xml:space="preserve">
+		<value>橙色</value>
+	</data>
+	<data name="ControlPauseToggle" xml:space="preserve">
+		<value>暂停 / 继续</value>
+	</data>
+	<data name="PlayChallengeTitle" xml:space="preserve">
+		<value>游玩挑战</value>
+	</data>
+	<data name="ShareChallengeUploadWait" xml:space="preserve">
+		<value>正在上传挑战，请稍候。</value>
+	</data>
+	<data name="JoystickElementAssignmentPollingWindowMessage" xml:space="preserve">
+		<value>按下手柄按钮，为 {0} 绑定按键。</value>
+	</data>
+	<data name="KeyboardElementAssignmentPollingWindowMessage" xml:space="preserve">
+		<value>按下键盘按键，为 {0} 绑定按键。</value>
+	</data>
+	<data name="AnyKeyStart" xml:space="preserve">
+		<value>按任意键开始</value>
+	</data>
+	<data name="ControlPreviousCameraType" xml:space="preserve">
+		<value>上一镜头类型</value>
+	</data>
+	<data name="ControlPreviousCameraView" xml:space="preserve">
+		<value>上一镜头视角</value>
+	</data>
+	<data name="Progress" xml:space="preserve">
+		<value>进度：</value>
+	</data>
+	<data name="Quality" xml:space="preserve">
+		<value>画质</value>
+	</data>
+	<data name="ControlQuickRestart" xml:space="preserve">
+		<value>快速重开</value>
+	</data>
+	<data name="Quit" xml:space="preserve">
+		<value>退出</value>
+	</data>
+	<data name="ROTD" xml:space="preserve">
+		<value>每日竞速</value>
+	</data>
+	<data name="LeaderboardNameROTDToday" xml:space="preserve">
+		<value>每日竞速 - 今日</value>
+	</data>
+	<data name="LeaderboardNameROTDYesterday" xml:space="preserve">
+		<value>每日竞速 - 昨日</value>
+	</data>
+	<data name="RaceType" xml:space="preserve">
+		<value>比赛类型</value>
+	</data>
+	<data name="NotificationRacingAgainst" xml:space="preserve">
+		<value>正在挑战</value>
+	</data>
+	<data name="Random" xml:space="preserve">
+		<value>随机</value>
+	</data>
+	<data name="Randomize" xml:space="preserve">
+		<value>随机生成</value>
+	</data>
+	<data name="RandomizeRegionDifficultyShape" xml:space="preserve">
+		<value>随机生成地区、难度和赛道形状</value>
+	</data>
+	<data name="Rank" xml:space="preserve">
+		<value>段位</value>
+	</data>
+	<data name="ReachNextStarOne" xml:space="preserve">
+		<value>达到 {0} 即可获得一颗星</value>
+	</data>
+	<data name="ReachDevGhostOne" xml:space="preserve">
+		<value>达到 {0} 即可解锁开发者幽灵赛车</value>
+	</data>
+	<data name="Record" xml:space="preserve">
+		<value>纪录</value>
+	</data>
+	<data name="Refresh" xml:space="preserve">
+		<value>刷新</value>
+	</data>
+	<data name="Region" xml:space="preserve">
+		<value>地区</value>
+	</data>
+	<data name="ElementAssignmentPrePollingWindowMessage" xml:space="preserve">
+		<value>松开所有摇杆，使其回到中心位置</value>
+	</data>
+	<data name="ChallengeRemainingTimeNotice" xml:space="preserve">
+		<value>剩余时间</value>
+	</data>
+	<data name="ROTDRemainingTime" xml:space="preserve">
+		<value>剩余
+时间</value>
+	</data>
+	<data name="Remove" xml:space="preserve">
+		<value>移除</value>
+	</data>
+	<data name="Replace" xml:space="preserve">
+		<value>替换</value>
+	</data>
+	<data name="Replay" xml:space="preserve">
+		<value>回放</value>
+	</data>
+	<data name="Resolution" xml:space="preserve">
+		<value>分辨率</value>
+	</data>
+	<data name="Restart" xml:space="preserve">
+		<value>重新开始</value>
+	</data>
+	<data name="RestoreDefaultsWindowTitle" xml:space="preserve">
+		<value>恢复默认设置</value>
+	</data>
+	<data name="Resume" xml:space="preserve">
+		<value>继续</value>
+	</data>
+	<data name="Search" xml:space="preserve">
+		<value>搜索</value>
+	</data>
+	<data name="SeedFormatHelp" xml:space="preserve">
+		<value>种子格式为 LLDDLL，L 代表字母，D 代表数字。</value>
+	</data>
+	<data name="SeedSelection" xml:space="preserve">
+		<value>选择种子</value>
+	</data>
+	<data name="SelectColor" xml:space="preserve">
+		<value>选择颜色</value>
+	</data>
+	<data name="SelectDifficulty" xml:space="preserve">
+		<value>选择难度</value>
+	</data>
+	<data name="SelectGameMode" xml:space="preserve">
+		<value>选择游戏模式</value>
+	</data>
+	<data name="MainMenuHelp" xml:space="preserve">
+		<value>选择游戏模式。</value>
+	</data>
+	<data name="SelectLevel" xml:space="preserve">
+		<value>选择赛道</value>
+	</data>
+	<data name="SelectRaceType" xml:space="preserve">
+		<value>选择比赛类型</value>
+	</data>
+	<data name="SelectRegion" xml:space="preserve">
+		<value>选择地区</value>
+	</data>
+	<data name="SelectHovercraft" xml:space="preserve">
+		<value>选择悬浮赛车</value>
+	</data>
+	<data name="ChallengeFindHelp" xml:space="preserve">
+		<value>选择挑战筛选条件，然后搜索。</value>
+	</data>
+	<data name="CreateChallengeHelp" xml:space="preserve">
+		<value>选择挑战并完成比赛，然后分享给其他玩家。</value>
+	</data>
+	<data name="SetLevelSeed" xml:space="preserve">
+		<value>设置赛道种子</value>
+	</data>
+	<data name="SfxVolume" xml:space="preserve">
+		<value>音效音量</value>
+	</data>
+	<data name="ShareChallenge" xml:space="preserve">
+		<value>分享挑战</value>
+	</data>
+	<data name="ShieldDelay" xml:space="preserve">
+		<value>护盾恢复间隔</value>
+	</data>
+	<data name="RankSkilled" xml:space="preserve">
+		<value>高手</value>
+	</data>
+	<data name="DefaultError" xml:space="preserve">
+		<value>发生错误，请稍后重试。</value>
+	</data>
+	<data name="Speed" xml:space="preserve">
+		<value>速度</value>
+	</data>
+	<data name="ChallengeStartButton" xml:space="preserve">
+		<value>开始挑战</value>
+	</data>
+	<data name="StartRace" xml:space="preserve">
+		<value>开始比赛</value>
+	</data>
+	<data name="Statistics" xml:space="preserve">
+		<value>统计</value>
+	</data>
+	<data name="ControlSteer" xml:space="preserve">
+		<value>转向轴</value>
+	</data>
+	<data name="ControlSteerLeft" xml:space="preserve">
+		<value>向左转</value>
+	</data>
+	<data name="ControlSteerRight" xml:space="preserve">
+		<value>向右转</value>
+	</data>
+	<data name="Summary" xml:space="preserve">
+		<value>比赛结算</value>
+	</data>
+	<data name="ShareChallengeFinished" xml:space="preserve">
+		<value>挑战短码为 {0}，快分享给其他玩家吧！</value>
+	</data>
+	<data name="SeedInputLocked" xml:space="preserve">
+		<value>该种子尚未解锁。解锁所有地区和难度后即可使用。</value>
+	</data>
+	<data name="RestoreDefaultsWindowMessage" xml:space="preserve">
+		<value>将恢复默认按键配置，是否继续？</value>
+	</data>
+	<data name="Time" xml:space="preserve">
+		<value>时间</value>
+	</data>
+	<data name="MetricElapsedTime" xml:space="preserve">
+		<value>用时</value>
+	</data>
+	<data name="TimeAttack" xml:space="preserve">
+		<value>计时赛</value>
+	</data>
+	<data name="Today" xml:space="preserve">
+		<value>今日</value>
+	</data>
+	<data name="TotalPlayer" xml:space="preserve">
+		<value>玩家总数</value>
+	</data>
+	<data name="Training" xml:space="preserve">
+		<value>训练</value>
+	</data>
+	<data name="TrainingMode" xml:space="preserve">
+		<value>训练模式</value>
+	</data>
+	<data name="Trajectory" xml:space="preserve">
+		<value>循迹性</value>
+	</data>
+	<data name="TurnSpeed" xml:space="preserve">
+		<value>转向速度</value>
+	</data>
+	<data name="ControlUICancel" xml:space="preserve">
+		<value>菜单取消</value>
+	</data>
+	<data name="ControlUIDown" xml:space="preserve">
+		<value>菜单向下</value>
+	</data>
+	<data name="ControlUIHorizontalNavigation" xml:space="preserve">
+		<value>菜单水平导航轴</value>
+	</data>
+	<data name="ControlUILeft" xml:space="preserve">
+		<value>菜单向左</value>
+	</data>
+	<data name="ControlUIRight" xml:space="preserve">
+		<value>菜单向右</value>
+	</data>
+	<data name="ControlUISubmit" xml:space="preserve">
+		<value>菜单确认</value>
+	</data>
+	<data name="ControlUISubmitSecondary" xml:space="preserve">
+		<value>菜单辅助确认</value>
+	</data>
+	<data name="ControlUIUp" xml:space="preserve">
+		<value>菜单向上</value>
+	</data>
+	<data name="ControlUIVerticalNavigation" xml:space="preserve">
+		<value>菜单垂直导航轴</value>
+	</data>
+	<data name="UseChallengeCodeTitle" xml:space="preserve">
+		<value>使用挑战代码</value>
+	</data>
+	<data name="UseCodeButton" xml:space="preserve">
+		<value>使用代码</value>
+	</data>
+	<data name="Validate" xml:space="preserve">
+		<value>确认</value>
+	</data>
+	<data name="Video" xml:space="preserve">
+		<value>画面</value>
+	</data>
+	<data name="WaitingForServer" xml:space="preserve">
+		<value>正在等待服务器……</value>
+	</data>
+	<data name="AchGoodStart" xml:space="preserve">
+		<value>赢得 1 次挑战</value>
+	</data>
+	<data name="AchNotBad" xml:space="preserve">
+		<value>赢得 10 次挑战</value>
+	</data>
+	<data name="AchImpressive" xml:space="preserve">
+		<value>赢得 100 次挑战</value>
+	</data>
+	<data name="AchYouWantAMedal" xml:space="preserve">
+		<value>赢得 20 次挑战</value>
+	</data>
+	<data name="AchInteresting" xml:space="preserve">
+		<value>赢得 50 次挑战</value>
+	</data>
+	<data name="WinRate" xml:space="preserve">
+		<value>胜率</value>
+	</data>
+	<data name="AchGod" xml:space="preserve">
+		<value>赢得每日竞速冠军</value>
+	</data>
+	<data name="Win" xml:space="preserve">
+		<value>胜场</value>
+	</data>
+	<data name="WinsChallengeDescription" xml:space="preserve">
+		<value>胜场：</value>
+	</data>
+	<data name="ColorYellow" xml:space="preserve">
+		<value>黄色</value>
+	</data>
+	<data name="Yes" xml:space="preserve">
+		<value>是</value>
+	</data>
+	<data name="Yesterday" xml:space="preserve">
+		<value>昨日</value>
+	</data>
+	<data name="ChallengeAlreadyPlayedError" xml:space="preserve">
+		<value>你已经游玩过该挑战，无法重复参加。</value>
+	</data>
+	<data name="NotRanked" xml:space="preserve">
+		<value>暂无排名</value>
+	</data>
+	<data name="UnlockRank" xml:space="preserve">
+		<value>你的段位提升至{0}</value>
+	</data>
+	<data name="ChallengePlayHelpText2" xml:space="preserve">
+		<value>该挑战只能参加一次。</value>
+	</data>
+	<data name="ChallengeHelpPopup2" xml:space="preserve">
+		<value>比赛结束或计时耗尽后，即可分享挑战。</value>
+	</data>
+	<data name="ChallengeHelpPopup1" xml:space="preserve">
+		<value>你有 10 分钟创造最佳成绩。</value>
+	</data>
+	<data name="ChallengePlayHelpText1" xml:space="preserve">
+		<value>你有 10 分钟创造最佳成绩。</value>
+	</data>
+	<data name="MissionStarCollected" xml:space="preserve">
+		<value>你已获得 {0} 颗星。</value>
+	</data>
+	<data name="UnlockMission" xml:space="preserve">
+		<value>已解锁新任务</value>
+	</data>
+	<data name="UnlockDevGhost" xml:space="preserve">
+		<value>已解锁开发者幽灵赛车</value>
+	</data>
+	<data name="UnlockDifficulty" xml:space="preserve">
+		<value>已解锁{0}难度</value>
+	</data>
+	<data name="UnlockHovercraft" xml:space="preserve">
+		<value>已解锁赛车：{0}</value>
+	</data>
+	<data name="UnlockHovercraftColor" xml:space="preserve">
+		<value>已解锁赛车涂装：{0}</value>
+	</data>
+	<data name="UnlockRegion" xml:space="preserve">
+		<value>已解锁地区：{0}</value>
+	</data>
+	<data name="YourRank" xml:space="preserve">
+		<value>你的段位</value>
+	</data>
+	<data name="PlayerRanking" xml:space="preserve">
+		<value>你的排名</value>
+	</data>
+	<data name="YourRankMultiLine" xml:space="preserve">
+		<value>你的
+段位</value>
+	</data>
+  <data name="RaceGo" xml:space="preserve"><value>出发！</value></data>
+  <data name="Finish" xml:space="preserve"><value>终点</value></data>
+  <data name="Demo" xml:space="preserve"><value>试玩版</value></data>
+  <data name="EnterSeed" xml:space="preserve"><value>输入种子……</value></data>
+  <data name="Units" xml:space="preserve"><value>单位</value></data>
+  <data name="CreditsDeveloper" xml:space="preserve"><value>游戏制作：Vincent Themereau
+@vthemereau</value></data>
+  <data name="CreditsAudio" xml:space="preserve"><value>音乐与音效：Gabe Castro</value></data>
+  <data name="CreditsDesign" xml:space="preserve"><value>赛车设计：Buryat Sky</value></data>
+  <data name="LoadingLevel is static" xml:space="preserve"><value>加载固定赛道</value></data>
+  <data name="LoadingLooking under the table" xml:space="preserve"><value>准备赛道</value></data>
+  <data name="LoadingRaceTrackFinder" xml:space="preserve"><value>规划赛道</value></data>
+  <data name="LoadingChunkDataCreator" xml:space="preserve"><value>生成地形数据</value></data>
+  <data name="LoadingChunkOverlappingSetter" xml:space="preserve"><value>衔接地形</value></data>
+  <data name="LoadingChunkMeshCreator" xml:space="preserve"><value>生成地形网格</value></data>
+  <data name="LoadingChunkMeshModeler" xml:space="preserve"><value>塑造地形</value></data>
+  <data name="LoadingChunkObjectCreator" xml:space="preserve"><value>创建地形</value></data>
+  <data name="LoadingCloudObjectCreator" xml:space="preserve"><value>生成云层</value></data>
+  <data name="LoadingSceneryObjectCreator" xml:space="preserve"><value>布置景物</value></data>
+  <data name="LoadingMountainObjectCreator" xml:space="preserve"><value>生成山脉</value></data>
+  <data name="LoadingSideArrowObjectCreator" xml:space="preserve"><value>放置指路标识</value></data>
+  <data name="LoadingRaceTrackObjectCreator" xml:space="preserve"><value>创建赛道</value></data>
+  <data name="LoadingBonusSlotCreator" xml:space="preserve"><value>放置奖励</value></data>
+  <data name="LoadingCombiner" xml:space="preserve"><value>整合场景</value></data>
+  <data name="Hovercraft0" xml:space="preserve"><value>泰坦</value></data>
+  <data name="Hovercraft3" xml:space="preserve"><value>追迹者</value></data>
+  <data name="Hovercraft2" xml:space="preserve"><value>巡迹者</value></data>
+  <data name="Hovercraft1" xml:space="preserve"><value>暴龙</value></data>
+  <data name="CreditsVersion" xml:space="preserve"><value>版本：0.8.1</value></data>
+  <data name="RaceStart" xml:space="preserve"><value>起点</value></data>
+</root>

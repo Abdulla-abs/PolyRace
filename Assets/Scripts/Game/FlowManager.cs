@@ -98,9 +98,9 @@ namespace Game
 			}
 			catch (System.Exception ex)
 			{
-				Debug.Log("Language " + lang + " not loaded, fallback on english");
+				Debug.Log("Language " + lang + " not loaded, fallback on default language");
 				Debug.LogException(ex);
-				TSW.Loca.DirtyLoca.UseLanguage("en");
+				TSW.Loca.DirtyLoca.UseLanguage(TSW.Loca.DirtyLoca.DefaultLanguageCode);
 			}
 
 			// bootstrap

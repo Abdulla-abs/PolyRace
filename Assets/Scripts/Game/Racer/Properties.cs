@@ -10,7 +10,7 @@ namespace Game.Racer
 
 		[SerializeField]
 		private string _hovercraftName;
-		public string HovercraftName => _hovercraftName;
+		public string HovercraftName => TSW.Loca.DirtyLoca.GetValueOrDefault("Hovercraft" + _id, _hovercraftName);
 
 		[SerializeField]
 		private int _id;

@@ -82,7 +82,7 @@ namespace Game.Player
 
 		public string GetLanguage()
 		{
-			return PlayerPrefs.GetString(PlayerPrefsName.LANGUAGE, "en");
+			return PlayerPrefs.GetString(PlayerPrefsName.LANGUAGE, TSW.Loca.DirtyLoca.DefaultLanguageCode);
 		}
 
 		public SpeedSystemType GetSpeedUnit()

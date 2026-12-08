@@ -968,3 +968,73 @@ RectTransform:
     type: 3}
   m_PrefabInstance: {fileID: 5776055532494037637}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &5776055530828704966 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 100000, guid: ec06d088362f14d5696d619eb0b08e64,
+    type: 3}
+  m_PrefabInstance: {fileID: 5776055530828606054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9177143744021288572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5776055530828704966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb817419914134e8595ce0d9ee05d66c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localizedKey: CreditsDeveloper
+--- !u!114 &5343883996894930995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5776055530888084902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb817419914134e8595ce0d9ee05d66c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localizedKey: CreditsVersion
+--- !u!1 &5776055530962015236 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 100000, guid: ec06d088362f14d5696d619eb0b08e64,
+    type: 3}
+  m_PrefabInstance: {fileID: 5776055530961916580}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6011757991952135396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5776055530962015236}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb817419914134e8595ce0d9ee05d66c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localizedKey: CreditsAudio
+--- !u!1 &5776055531744080961 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 100000, guid: ec06d088362f14d5696d619eb0b08e64,
+    type: 3}
+  m_PrefabInstance: {fileID: 5776055531744047841}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6920423380362352557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5776055531744080961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb817419914134e8595ce0d9ee05d66c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localizedKey: CreditsDesign

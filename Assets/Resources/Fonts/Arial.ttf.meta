@@ -9,6 +9,8 @@ TrueTypeFontImporter:
   includeFontData: 1
   use2xBehaviour: 0
   fontNames: []
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 483d01eba6b14f7da41dce6f2b7d447d, type: 3}
   customCharacters: 
   fontRenderingMode: 0
   userData: 
