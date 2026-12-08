@@ -61,6 +61,8 @@ namespace Game
 		private PauseState _pauseState;
 		private Metrics.Collection _currentMetrics;
 		private GameState _gameState = GameState.None;
+		public GameState PerformanceState => _gameState;
+		public bool PerformancePaused => _pauseState != null;
 		private EndRaceType _endRaceType = EndRaceType.None;
 		private MainMenuRabbit _existingRabbit;
 		private readonly float _animateEndRaceTime = 1.5f;

@@ -1,0 +1,13 @@
+{
+    "name": "PolyRace.Performance.EditorTests",
+    "references": [
+        "PolyRace.Game",
+        "Unity.Postprocessing.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}

@@ -1,0 +1,5 @@
+{
+    "name": "PolyRace.Performance.PlayModeTests",
+    "references": ["PolyRace.Game"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

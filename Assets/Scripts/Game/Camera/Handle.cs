@@ -13,6 +13,7 @@ namespace Game.Camera
 		{
 			GameObject camera = CreateCamera(_cameraPrefab);
 			ActiveCamera = camera.GetComponent<UnityEngine.Camera>();
+			Game.Performance.TvPerformance.ConfigureCamera(ActiveCamera);
 			HandleInitialize();
 		}
 
