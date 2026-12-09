@@ -1,4 +1,14 @@
 
+# PolyRace — WPSky Virtual Gamepad & Motion Sample
+
+[中文说明 / Chinese README](README.zh-CN.md)
+
+This fork is a WPSky (顽皮狮) virtual gamepad and phone motion sample, based on [vthem/PolyRace](https://github.com/vthem/PolyRace). It demonstrates menu navigation with the phone gamepad, racing steering with phone tilt, and acceleration/braking with buttons.
+
+The current fork targets **Unity 2019.4.41f2** and the WPSky Android TV game host. It embeds the motion source snapshot from WPSky Pose SDK (`com.wpsky.pose`, `0.7.0-preview.2`), including automatic collection requests. This is a source preview, not a bundled release of the full SDK. See the [Chinese README](README.zh-CN.md) for host requirements, SDK integration, controls, lifecycle handling, and export instructions.
+
+The original project overview, credits, and licensing information are retained below. The original Unity 2020 instructions describe the upstream project; use the fork's Unity 2019 instructions above for this sample.
+
 # Overview
 
 ![](Docs/main-visual.png)
