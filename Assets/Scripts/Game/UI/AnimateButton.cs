@@ -26,18 +26,28 @@ namespace Game.UI
 
 		public void OnDeselect(BaseEventData eventData)
 		{
-			_text.DOKill();
+			ResetAnimation();
+		}
+
+		private void OnDisable()
+		{
+			ResetAnimation();
+		}
+
+		private void ResetAnimation()
+		{
 			if (_text == null)
 			{
-				Debug.LogWarning("not set:" + name);
+				return;
 			}
+			_text.DOKill();
 			_text.localScale = Vector3.one;
 		}
 
 		public void Animate()
 		{
 			_text.DOKill();
-			_text.DOPunchScale(Vector3.one * _strength, _duration, _vibrato);
+			_text.DOPunchScale(Vector3.one * _strength, _duration, _vibrato).SetUpdate(true);
 		}
 	}
 }

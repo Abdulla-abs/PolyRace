@@ -785,7 +785,7 @@ namespace Game
 				}
 				else
 				{
-					if (Config.GetAsset().AutoAcceleration)
+					if (!GameInputManager.UsesVirtualPad && Config.GetAsset().AutoAcceleration)
 					{
 						return 1f;
 					}
@@ -801,7 +801,7 @@ namespace Game
 		{
 			PlayerRacer.CommandModule.AccelerateInputGetter = () =>
 			{
-				if (Config.GetAsset().AutoAcceleration)
+				if (!GameInputManager.UsesVirtualPad && Config.GetAsset().AutoAcceleration)
 				{
 					return 1f;
 				}

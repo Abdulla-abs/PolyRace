@@ -39,6 +39,7 @@ namespace Game.UI
 		public void OnSelect(BaseEventData eventData)
 		{
 			InitializeOnce();
+			StopAllCoroutines();
 			_text.color = _highlightColor;
 			StartCoroutine(Animate());
 		}
@@ -66,7 +67,7 @@ namespace Game.UI
 			while (true)
 			{
 				_animator.Animate();
-				yield return new WaitForSeconds(_blinkPeriod);
+				yield return new WaitForSecondsRealtime(_blinkPeriod);
 			}
 		}
 	}

@@ -1,0 +1,6 @@
+{
+    "name": "PolyRace.VirtualPad.Tests",
+    "references": ["PolyRace.Game", "Unity.InputSystem", "Unity.InputSystem.TestFramework"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

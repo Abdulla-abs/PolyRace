@@ -17,6 +17,7 @@ namespace Game.Input
 		public static event System.Action OnMouseActivityChanged;
 		public static bool IsMouseActive => Instance._isMouseActive;
 		public static bool MouseActivityEventState { get; set; } = true;
+		public static bool UsesVirtualPad => Instance._virtualPad != null && Instance._virtualPad.OwnsRacerInput;
 
 		public static bool GetBool(GameInputAction inputAction)
 		{
@@ -94,6 +95,7 @@ namespace Game.Input
 		private readonly List<InputActionCallbackContext> _inputPressed = new List<InputActionCallbackContext>();
 		private InputDevice _lastUsedDevice;
 		private bool _isMouseActive = false;
+		private TvVirtualPadInput _virtualPad;
 
 		protected override void SingletonCreate()
 		{
@@ -113,6 +115,7 @@ namespace Game.Input
 				}
 			}
 			InputSystem.onEvent += OnInputSystemEvent;
+			_virtualPad = gameObject.AddComponent<TvVirtualPadInput>();
 		}
 
 		private bool _GetBool(GameInputAction inputAction)
@@ -144,6 +147,9 @@ namespace Game.Input
 
 		private float _GetFloat(GameInputAction inputAction)
 		{
+			float remoteValue;
+			if (_virtualPad != null && _virtualPad.TryReadRacerAction(inputAction, out remoteValue))
+				return remoteValue;
 			if (_unityActionDict.TryGetValue(inputAction, out UnityInputAction action))
 			{
 				return action.ReadValue<float>();
